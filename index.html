@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AHON TA! | 2.5D Flood Preparedness Education</title>
+  <meta name="description" content="AHON TA! is a 2.5D animated film and companion website for community-based flood hazard awareness in Barangay Matina Pangi, Davao City.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="assets/style.css?v=18">
+</head>
+<body>
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a href="#home" class="brand" aria-label="Ahon Ta! home">
+        <img class="brand-logo" src="assets/ahon-ta-logo.png" alt="Ahon Ta! Flood Preparedness and Community Resilience, Matina Pangi, Davao City">
+        <span class="brand-copy">
+          <strong>AHON TA!</strong>
+          <span>BRGY. MATINA PANGI</span>
+        </span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#warnings">Warnings</a></li>
+        <li><a href="#learn">Learn</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#evacuate">Evacuate</a></li>
+        <li><a href="#checklist">Checklist</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Change language to Bisaya">Bisaya</button>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero">
+      <div class="hero-inner" data-reveal>
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span class="hero-brand">AHON TA!</span>
+            <span class="hero-word"><span class="hero-title-accent">Rise before</span> <span class="hero-title-white">the water does.</span></span>
+          </h1>
+          <p class="hero-text">
+            The community flood preparedness hub for Barangay Matina Pangi, Davao City.
+            Watch the awareness film, learn the alert levels, pack your 72-hour go-bag,
+            and keep every emergency hotline one tap away.
+          </p>
+          <div class="hero-actions">
+            <a href="#film" class="btn btn-primary">Watch the film</a>
+            <a href="#warnings" class="btn btn-secondary">Learn alert levels</a>
+          </div>
+        </div>
+        <div class="hero-logo-wrap">
+          <img class="hero-logo" src="assets/ahon-ta-logo.png" alt="Ahon Ta! Logo">
+        </div>
+      </div>
+    </section>
+    <!-- ===================== FILM ===================== -->
+    <section id="film" class="section film-section">
+      <div class="container">
+        <div class="film-content">
+          <p class="film-eyebrow film-video-eyebrow">
+            <svg class="film-video-eyebrow-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M7 5v14M17 5v14M3 9h4m-4 6h4m10-6h4m-4 6h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span>2.5D ANIMATED FILM</span>
+          </p>
+          <div class="film-video-frame">
+            <video class="film-video" controls preload="metadata" playsinline poster="assets/ahon-ta-preview.jpg">
+              <source src="assets/ahon-ta-film.mp4" type="video/mp4">
+              Your browser does not support the HTML5 video player.
+            </video>
+          </div>
+          <p class="film-video-caption">You can also view this on our YT Channel: <a href="https://youtu.be/Y7aj_NAZDkA?si=Et7Anmzvv6hZdGD8" target="_blank" rel="noopener noreferrer">Watch the film</a></p>
+          <div class="film-copy">
+            <p class="film-eyebrow">LEARN THROUGH STORY</p>
+            <h2 class="film-title">THE AHON TA! 2.5D ANIMATED FILM</h2>
+            <p>A locally grounded, Bisaya-centric educational story that turns flood warnings, go-bag preparation, and evacuation guidance into visual steps residents can follow.</p>
+            <p>The film is intended to use Bisaya dialogue and culturally familiar details. Follow current barangay and government instructions during an actual emergency.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== LEARN 1: RAINFALL WARNINGS ===================== -->
+    <section id="warnings" class="section alert-guide">
+      <div class="container">
+        <p class="alert-guide-kicker"><svg class="alert-guide-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.5 20.5h19L12 3.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 9v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>Warnings</p>
+        <h2 class="section-title">Flood alert level guide</h2>
+        <p class="section-sub">Know what each river warning stage means and what to do the moment it's called.</p>
+        <div class="alert-level-grid">
+          <article class="alert-level-card yellow">
+            <span class="alert-level-tag">ALERT - YELLOW</span>
+            <div class="alert-level-title">
+              <span class="alert-level-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M24 5 3.8 41h40.4L24 5Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M24 16v12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="34" r="2" fill="currentColor"/></svg>
+              </span>
+              <h3>Yellow Alert Level</h3>
+            </div>
+            <p>Matina River water level is steadily rising. Stay alert, charge all phones and prepare to stay tuned to official broadcasts, and check your go-bag.</p>
+            <small>Trigger · 2.0m river level</small>
+          </article>
+          <article class="alert-level-card orange">
+            <span class="alert-level-tag">ALERT - ORANGE</span>
+            <div class="alert-level-title">
+              <span class="alert-level-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M24 5 3.8 41h40.4L24 5Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M24 16v12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="34" r="2" fill="currentColor"/></svg>
+              </span>
+              <h3>Orange Alert Level</h3>
+            </div>
+            <p>Water is approaching riverbank capacity. Prepare for evacuation, plan routes and prepare with disabilities for early movement to evacuation centers.</p>
+            <small>Trigger · 3.0m river level</small>
+          </article>
+          <article class="alert-level-card red">
+            <span class="alert-level-tag">ALERT - RED</span>
+            <div class="alert-level-title">
+              <span class="alert-level-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M24 5 3.8 41h40.4L24 5Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M24 16v12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="34" r="2" fill="currentColor"/></svg>
+              </span>
+              <h3>Red Evacuation Level</h3>
+            </div>
+            <p>Imminent river overflow. Evacuate immediately following designated community escape routes to high ground or assigned evacuation shelters.</p>
+            <small>Trigger · 4.0m river level</small>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== LEARN: WHAT TO DO ===================== -->
+    <section id="learn" class="section learn-actions-section">
+      <div class="container">
+        <p class="learn-actions-kicker"><svg class="learn-actions-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.2C9.6 4.7 6.7 4.5 3.5 5.4v13c3.2-.9 6.1-.7 8.5.8m0-13c2.4-1.5 5.3-1.7 8.5-.8v13c-3.2-.9-6.1-.7-8.5.8m-8.5-13v13m8.5-13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Learn</p>
+        <h2 class="section-title" id="learn-actions-title">LEARN: WHAT TO DO</h2>
+        <div class="learn-carousel" data-carousel="phases" role="group" aria-roledescription="carousel" aria-labelledby="learn-actions-title">
+          <button class="arrow prev learn-arrow" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+          <div class="learn-stage">
+            <article class="learn-slide" aria-roledescription="slide" aria-label="1 of 4" aria-hidden="true">
+              <h3>BEFORE THE FLOOD</h3>
+              <ul>
+                <li>Find out how often your location is likely to be flooded.</li>
+                <li>Know the flood warning system in your community and be sure your family knows it.</li>
+                <li>Keep informed about daily weather conditions.</li>
+                <li>Designate an evacuation area for the family and livestock.</li>
+                <li>Assign family members tasks and responsibilities according to an evacuation plan.</li>
+                <li>Keep a stock of food which requires little cooking and refrigeration; electric power may be interrupted.</li>
+                <li>Keep a transistorized radio and flashlight with spare batteries, emergency cooking equipment, candies, matches and first aid kit handy in case of emergency.</li>
+                <li>Store supplies and other household effects above expected flood water level.</li>
+                <li>Securely anchor weak dwellings and items.</li>
+              </ul>
+            </article>
+            <article class="learn-slide" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
+              <h3>WHEN WARNED OF FLOOD</h3>
+              <ul>
+                <li>Watch for rapidly rising flood waters.</li>
+                <li>Listen to your radio for emergency instructions.</li>
+                <li>If you find it necessary to evacuate, move to a safe area before access is cut off by flood waters.</li>
+                <li>Store drinking water in containers, water service may be interrupted.</li>
+                <li>Move household belongings to upper levels.</li>
+                <li>Get livestock to higher ground.</li>
+                <li>Turn off electricity at the main switch in the building before evacuating and also lock your house.</li>
+              </ul>
+            </article>
+            <article class="learn-slide" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
+              <h3>DURING THE FLOOD</h3>
+              <ul>
+                <li>Avoid areas subject to sudden flooding.</li>
+                <li>Do not attempt to cross rivers or streams when water is above your knees.</li>
+                <li>Beware of water-covered roads and bridges.</li>
+                <li>Avoid unnecessary exposure to the elements.</li>
+                <li>Do not go swimming or boating in swollen rivers.</li>
+                <li>Eat only well-cooked food. Protect leftovers against contamination.</li>
+                <li>Drink clean or preferably boiled water ONLY.</li>
+              </ul>
+            </article>
+            <article class="learn-slide" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
+              <h3>AFTER THE FLOOD</h3>
+              <ul>
+                <li>Re-enter the dwelling cautiously using a flashlight, not a lantern or torch. Flammable materials may be inside.</li>
+                <li>Be alert for fire hazards like broken wires.</li>
+                <li>Do not eat food or drink water until they have been checked for flood-water contamination.</li>
+                <li>Report broken utility lines (electricity, water, gas, and telephone) to the appropriate authorities.</li>
+                <li>Do not turn on the main switch or use appliances and other equipment until they have been checked by a competent electrician.</li>
+                <li>Consult health authorities for immunization requirements.</li>
+                <li>Do not go into disaster areas. Your presence might hamper rescue and other emergency operations.</li>
+              </ul>
+            </article>
+          </div>
+          <button class="arrow next learn-arrow" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+          <div class="dots learn-dots" role="group" aria-label="Choose slide"></div>
+        </div>
+        <p class="learn-source-note">Source: <a href="https://pagasa.dost.gov.ph/learning-tools/floods" target="_blank" rel="noopener noreferrer">DOST-PAGASA — Flood Safety Rules</a></p>
+      </div>
+    </section>
+    <!-- ===================== EMERGENCY HOTLINES AND MAP ===================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+          <p class="section-kicker"><svg class="contact-kicker-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Contact</p>
+          <h2 class="section-title">Critical contact numbers</h2>
+          <p class="section-sub">Reach official disaster responders and local barangay leaders instantly.</p>
+          <div class="hotline-cards">
+            <article class="hotline-card">
+              <div class="hotline-card-heading">
+                <span class="hotline-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h10v3H7zM5 8h14l1.5 11h-17z"/><path d="M10 11h4m-2-2v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+                <h3>Davao City Central 911</h3>
+              </div>
+              <p class="hotline-description">Primary 24/7 emergency responder for medical, rescue, and fire emergencies across Davao City.</p>
+              <div class="hotline-card-actions">
+                <a class="hotline-call" href="tel:911"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>Dial 911</span></a>
+              </div>
+            </article>
+            <article class="hotline-card">
+              <div class="hotline-card-heading">
+                <span class="hotline-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V8l7-4 7 4v12M8 10h2v2H8zm6 0h2v2h-2zm-6 4h2v2H8zm6 0h2v2h-2zm-2 6v-4h-2v4"/></svg></span>
+                <h3>CDRRMO Davao Landlines</h3>
+              </div>
+              <p class="hotline-description">City Disaster Risk Reduction and Management Office for flood monitoring updates.</p>
+              <div class="hotline-card-actions">
+                <a class="hotline-call" href="tel:+63822952387"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>(082) 295-2387</span></a>
+                <a class="hotline-call" href="tel:+63822242535"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>(082) 224-2535</span></a>
+                <a class="hotline-call" href="tel:+638222858984"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>(082) 285-8984</span></a>
+              </div>
+            </article>
+            <article class="hotline-card">
+              <div class="hotline-card-heading">
+                <span class="hotline-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 5h4m-3 13h2"/></svg></span>
+                <h3>CDRRMO Mobile Lines</h3>
+              </div>
+              <p class="hotline-description">Direct mobile hotlines for the disaster office when landlines are busy or unreachable.</p>
+              <div class="hotline-card-actions">
+                <div class="hotline-number-group">
+                  <span class="hotline-network">Globe</span>
+                  <a class="hotline-call" href="tel:+639276045797"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>0927-604-5797</span></a>
+                  <a class="hotline-call" href="tel:+639063674671"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>0906-367-4671</span></a>
+                </div>
+                <div class="hotline-number-group">
+                  <span class="hotline-network">Smart</span>
+                  <a class="hotline-call" href="tel:+639190711111"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>0919-071-1111</span></a>
+                  <a class="hotline-call" href="tel:+639393405675"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>0939-340-5675</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="hotline-card">
+              <div class="hotline-card-heading">
+                <span class="hotline-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 19 6v5.5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M12 7c2 2 2 4 0 6-1.5-1.5-1.5-3 0-6Zm-3 8h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+                <h3>Bureau of Fire Protection</h3>
+              </div>
+              <p class="hotline-description">Davao City fire suppression and rescue response.</p>
+              <div class="hotline-card-actions">
+                <a class="hotline-call" href="tel:+63822216658"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>(082) 221-6658</span></a>
+              </div>
+            </article>
+            <article class="hotline-card">
+              <div class="hotline-card-heading">
+                <span class="hotline-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 20 6v5.2c0 5-3.5 8.5-8 10.3-4.5-1.8-8-5.3-8-10.3V6z"/><path d="M12 7v7m0 3h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+                <h3>PNP Emergency</h3>
+              </div>
+              <p class="hotline-description">Philippine National Police emergency response line.</p>
+              <div class="hotline-card-actions">
+                <a class="hotline-call" href="tel:117"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>Dial 117</span></a>
+                <a class="hotline-call" href="tel:911"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>Dial 911</span></a>
+              </div>
+            </article>
+            <article class="hotline-card">
+              <div class="hotline-card-heading">
+                <span class="hotline-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 21 7v5c0 4.5-3.5 7.5-9 9-5.5-1.5-9-4.5-9-9V7z"/><path d="M12 7v9m-4.5-4.5h9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+                <h3>Philippine Red Cross — Davao</h3>
+              </div>
+              <p class="hotline-description">Emergency medical assistance, blood services, and disaster relief operations.</p>
+              <div class="hotline-card-actions">
+                <a class="hotline-call" href="tel:+63822276650"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.8 5.8l1.6-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>(082) 227-6650</span></a>
+              </div>
+            </article>
+          </div>
+          <p class="contact-additional">
+            <span>Other useful contacts:</span>
+            <a href="tel:+639513617703">Barangay Matina Pangi Hall · 0951 361 7703</a>
+            <a href="tel:+63289111406">NDRRMC · (02) 8911-1406</a>
+            <a href="tel:+63282840800">PAGASA · (02) 8284-0800</a>
+            <a href="tel:143">Philippine Red Cross national hotline · 143</a>
+            <span class="contact-confirmation">Confirm local hotline availability with the relevant office before relying on it.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== EVACUATION INFORMATION ===================== -->
+    <section id="evacuate" class="section evacuation-section">
+      <div class="container">
+        <p class="section-kicker"><svg class="evacuation-kicker-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Evacuate</p>
+        <h2 class="section-title">Evacuation map</h2>
+        <p class="section-sub">Know where to go before the water rises — mapped for Barangay Matina Pangi.</p>
+        <div class="evacuation-map-panel">
+          <div class="evacuation-map-column">
+            <div id="evacuation-map" role="application" aria-label="Interactive map with the official Matina Pangi Elementary School and Barangay Matina Pangi Hall evacuation sites">
+              <p id="map-status" class="map-status" aria-live="polite">Loading interactive map…</p>
+            </div>
+            <div class="evacuation-map-controls">
+              <p class="location-status" id="location-status" aria-live="polite">Map shows the two designated evacuation sites. Site positions are approximate; confirm availability with the barangay.</p>
+              <div class="evacuation-actions">
+                <button class="btn btn-primary" id="locate-me-btn" type="button">Use my location</button>
+                <a class="btn btn-secondary" id="nearby-centers-link" href="https://www.google.com/maps/search/?api=1&amp;query=evacuation+center+Matina+Pangi+Davao+City" target="_blank" rel="noopener noreferrer">Search evacuation centers</a>
+              </div>
+            </div>
+          </div>
+          <div class="evacuation-site-list" aria-label="Designated evacuation sites">
+            <article class="evacuation-site">
+              <button class="evacuation-site-card school-site" type="button" data-site-id="school" aria-pressed="false" aria-label="Show Matina Pangi Elementary School on the map">
+                <span class="evacuation-site-heading">
+                  <span class="evacuation-site-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg></span>
+                  <span class="evacuation-site-name">Matina Pangi Elementary School</span>
+                  <span class="evacuation-site-badge">Evacuation site</span>
+                </span>
+                <span class="evacuation-site-description">Km. 9, Talomo, Davao City. Select to show this designated evacuation site on the map.</span>
+              </button>
+              <a class="evacuation-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=7.0870939%2C125.5576317" target="_blank" rel="noopener noreferrer">Get directions</a>
+            </article>
+            <article class="evacuation-site">
+              <button class="evacuation-site-card hall-site" type="button" data-site-id="hall" aria-pressed="false" aria-label="Show Barangay Matina Pangi Hall on the map">
+                <span class="evacuation-site-heading">
+                  <span class="evacuation-site-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10h18v11H3zM2 10l2-6h5l3 6m1 0 3-6h4l2 6M8 14h8v7H8z"/></svg></span>
+                  <span class="evacuation-site-name">Barangay Matina Pangi Hall</span>
+                  <span class="evacuation-site-badge">Evacuation site</span>
+                </span>
+                <span class="evacuation-site-description">Matina Pangi Road, Purok 8-A. Select to show this designated evacuation site on the map.</span>
+              </button>
+              <a class="evacuation-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=7.0819072%2C125.5610427" target="_blank" rel="noopener noreferrer">Get directions</a>
+            </article>
+            <p class="evacuation-site-note">Confirm which center is open and the safest route with Barangay Matina Pangi before travelling. Follow barangay and responder instructions during an emergency.</p>
+          </div>
+        </div>
+        <p class="map-attribution">Site positions © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> (approximate). Map tiles © <a href="https://www.esri.com/" target="_blank" rel="noopener noreferrer">Esri</a>.</p>
+      </div>
+    </section>
+    <!-- ===================== GO BAG CHECKLIST ===================== -->
+    <section id="checklist" class="section checklist-section">
+      <div class="container">
+        <p class="section-kicker">Prepare</p>
+        <h2 class="section-title">Emergency Go-Bag Checklist</h2>
+        <p class="section-sub">Check off items as you pack them to measure your household's emergency readiness.</p>
+        <div class="checklist-box">
+          <div class="checklist-main">
+            <div class="progress-row">
+              <p id="check-count">Emergency kit readiness</p>
+              <span id="check-percent">0% complete</span>
+              <div class="checklist-actions">
+                <button class="link-btn" id="check-reset" type="button">Clear all</button>
+              </div>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Go bag packing progress" aria-valuemin="0" aria-valuemax="27" aria-valuenow="0"><span id="check-bar"></span></div>
+            <p class="check-save-status" id="check-save-status" role="status" hidden></p>
+            <p class="check-complete" id="check-complete" role="status" hidden>Assessment complete! Your go bag checklist is done.</p>
+            <dialog class="completion-dialog" id="check-complete-dialog" aria-labelledby="completion-title" aria-describedby="completion-description">
+              <div class="completion-dialog-content">
+                <span class="completion-icon" aria-hidden="true">✓</span>
+                <p class="completion-kicker">Go bag checklist</p>
+                <h2 id="completion-title">Assessment complete!</h2>
+                <p id="completion-description">You checked every item. Your household go bag is ready to review. The checklist will reset when you close this bag checklist.</p>
+                <button class="btn btn-primary completion-close" id="completion-close" type="button">Got it</button>
+              </div>
+            </dialog>
+            <div class="checklist-categories" id="checklist-items"></div>
+          </div>
+        </div>
+        <p class="checklist-source-note">Source: <a href="https://www.unicef.org/philippines/emergency-go-bag-checklist" target="_blank" rel="noopener noreferrer">UNICEF Philippines — Emergency Go-Bag Checklist</a></p>
+      </div>
+    </section>
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="about">
+      <div class="about-container">
+        <div class="about-header">
+          <figure class="media about-media">
+            <img src="assets/ahon-ta-logo.png" alt="AHON TA! capstone project logo">
+          </figure>
+          <div class="about-intro">
+            <h2 class="about-title">About</h2>
+            <p class="about-lead">AHON TA!: A 2.5D Animation for Community-Based Flood Hazard Awareness in Matina Pangi, Davao City.</p>
+            <p>
+              Floods can happen fast, and early action saves lives. AHON TA! is a short 2.5D animated film and website made to help the people of Barangay Matina Pangi get ready before a flood: take warnings seriously, prepare a go-bag, know where the evacuation centers are, and leave right away when the barangay calls for evacuation.
+            </p>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="about-left">
+            <div class="about-detail">
+              <h3>What you'll find here</h3>
+              <ul>
+                <li><strong>The film:</strong> a story about what can happen when early warnings are ignored</li>
+                <li><strong>Preparedness guides:</strong> a go-bag checklist and flood safety tips</li>
+                <li><strong>Evacuation info:</strong> designated evacuation centers in Matina Pangi</li>
+                <li><strong>Evaluation form:</strong> share what you think of the film and website through the separate research form</li>
+              </ul>
+            </div>
+            <div class="about-detail">
+              <h3>Who it's for</h3>
+              <p>Matina Pangi residents first, as well as barangay officials, BDRRMO responders, and disaster-response volunteers who can use it in community awareness activities.</p>
+            </div>
+          </div>
+          <aside class="about-detail about-note">
+            <h3>Please note</h3>
+            <p>This website is for education and awareness only. It does not provide live flood monitoring, emergency dispatch, or official evacuation orders. During an emergency, always follow instructions from your barangay officials and the BDRRMO.</p>
+          </aside>
+        </div>
+        <div class="about-project">
+          <h3>About the project</h3>
+          <p>AHON TA! is a capstone project by NightShift Studio, BSEMC – Digital Animation Technology, Jose Maria College Foundation, Inc.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-grid">
+        <section class="footer-box footer-team" aria-labelledby="footer-team-title">
+          <div class="footer-team-heading">
+            <p class="footer-label">The people behind the project</p>
+            <h2 id="footer-team-title">Project team</h2>
+          </div>
+          <ul>
+            <li>Apple Mae B. Chan</li>
+            <li>Jimrose H. Rebusa</li>
+            <li>Jreyand D. Retirva</li>
+          </ul>
+          <p class="footer-affiliation">Jose Maria College Foundation Inc.</p>
+        </section>
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/ahon-ta-logo.png" alt="Ahon Ta! Flood Preparedness and Community Resilience, Matina Pangi, Davao City">
+          <p class="footer-brand-name">AHON TA!</p>
+          <p class="footer-location">Matina Pangi · Davao City</p>
+        </div>
+        <section class="footer-box footer-evaluation" aria-labelledby="footer-evaluation-title">
+          <p class="footer-label">Privacy &amp; research</p>
+          <h2 id="footer-evaluation-title">Study evaluation</h2>
+          <p>After the film showing, participants complete one post-survey using a Knowledge, Attitudes, and Practices (KAP) assessment; no pre-survey is administered. The survey is conducted separately. The visitor counter uses a random browser cookie to maintain anonymous total and active counts; this site does not collect names or survey responses.</p>
+        </section>
+      </div>
+      <section class="footer-box footer-evaluation-forms" aria-labelledby="evaluation-form-instruction">
+        <p class="footer-evaluation-instruction" id="evaluation-form-instruction">Please select your participant category below (Resident, DRRM Expert, IT Expert, or EMC Expert) and click the corresponding link to complete the evaluation form.</p>
+        <div class="footer-evaluation-form-grid">
+          <article class="footer-evaluation-form">
+            <h3>Residents</h3>
+            <a href="https://forms.gle/xNULQ1Mx5Npkqm3z8" target="_blank" rel="noopener noreferrer">Open Residents evaluation form</a>
+          </article>
+          <article class="footer-evaluation-form">
+            <h3>IT Experts</h3>
+            <a href="https://forms.gle/dEYyCRAfeg6YeRsD7" target="_blank" rel="noopener noreferrer">Open IT Experts evaluation form</a>
+          </article>
+          <article class="footer-evaluation-form">
+            <h3>DRRM Experts</h3>
+            <a href="https://forms.gle/WKmHpbcmDec17Guo7" target="_blank" rel="noopener noreferrer">Open DRRM Experts evaluation form</a>
+          </article>
+          <article class="footer-evaluation-form">
+            <h3>EMC Experts</h3>
+            <a href="https://forms.gle/NVDb3rueET9deWs3A" target="_blank" rel="noopener noreferrer">Open EMC Experts evaluation form</a>
+          </article>
+        </div>
+      </section>
+      <aside class="footer-disclaimer" aria-labelledby="footer-disclaimer-title">
+        <h2 id="footer-disclaimer-title">Important information</h2>
+        <p>This website is developed solely for educational purposes and informational demonstrations. It is not intended to replace or serve as an alternative to official weather updates, weather forecasts, or news sources. Always refer to official weather agencies and trusted news sources for accurate, updated, and reliable information.</p>
+      </aside>
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 AHON TA! Capstone Project</p>
+        <a class="footer-top-link" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="assets/script.js?v=13"></script>
+</body>
+</html>
