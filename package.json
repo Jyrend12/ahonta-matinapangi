@@ -1,0 +1,13 @@
+{
+  "name": "ahon-ta-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AHON TA! flood preparedness education website",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test server.test.js"
+  }
+}
