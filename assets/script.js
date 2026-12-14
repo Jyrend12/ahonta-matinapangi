@@ -71,27 +71,19 @@
     "Choose warning": "Pilia ang pasidaan",
     "Yellow warning": "Dilaw nga pasidaan",
     "Flood alert level guide": "Giya sa mga lebel sa pasidaan sa baha",
-    "Know what each river warning stage means and what to do the moment it's called.": "Hibaloi ang kahulogan sa matag lebel sa pasidaan sa suba ug unsay angay buhaton kon ipahibalo kini.",
-    "ALERT - YELLOW": "ALERTO - DILAW",
-    "Yellow Alert Level": "Lebel sa Dilaw nga Alerto",
-    "Matina River water level is steadily rising. Stay alert, charge all phones and prepare to stay tuned to official broadcasts, and check your go-bag.": "Padayon sa pagsaka ang lebel sa tubig sa Suba sa Matina. Pagmatngon, i-charge ang mga telepono, paminaw sa opisyal nga mga pahibalo, ug susiha ang imong go-bag.",
-    "Trigger · 2.0m river level": "Sukdanan · 2.0 m nga lebel sa suba",
-    "Possible flooding in low-lying areas. Monitor official updates and prepare your household.": "Posible ang pagbaha sa ubos nga mga lugar. Bantayi ang opisyal nga pahibalo ug andama ang panimalay.",
-    "Rainfall rate: 7.5–15 mm/hour": "Kusog sa pag-ulan: 7.5–15 mm/oras",
+    "Know what each DOST-PAGASA rainfall warning signal means and what action to take immediately.": "Hibaloi ang kahulogan sa matag signal sa pasidaan sa ulan sa DOST-PAGASA ug unsay buhaton dayon.",
+    "Yellow Rainfall Warning Signal": "Yellow Rainfall Warning Signal",
+    "Heavy rainfall observed within one hour and expected to continue in the next two hours. Flooding is possible in low-lying and river areas stay tuned to official updates and prepare your go-bag.": "Kusog nga pag-ulan sulod sa usa ka oras ug magpadayon sa sunod nga duha ka oras. Posible ang pagbaha magbinantayon ug andama ang imong go-bag.",
+    "Action • MONITOR": "Aksyon • MONITOR",
     "Orange warning": "Kahel nga pasidaan",
-    "ALERT - ORANGE": "ALERTO - KAHEL",
-    "Orange Alert Level": "Lebel sa Kahel nga Alerto",
-    "Water is approaching riverbank capacity. Prepare for evacuation, plan routes and prepare with disabilities for early movement to evacuation centers.": "Hapit na mosobra ang tubig sa pangpang sa suba. Pag-andam sa pagbakwit, pagplano sa agianan, ug tabangi ang mga tawong adunay kapansanan nga makaadto og sayo sa mga sentro sa pagbakwit.",
-    "Trigger · 3.0m river level": "Sukdanan · 3.0 m nga lebel sa suba",
-    "Flooding is dangerous. Stay alert and prepare to evacuate when instructed.": "Delikado ang baha. Pagmatngon ug pag-andam sa pagbakwit kon sugoon.",
-    "Rainfall rate: 15–30 mm/hour": "Kusog sa pag-ulan: 15–30 mm/oras",
+    "Orange Rainfall Warning Signal": "Orange Rainfall Warning Signal",
+    "Intense rainfall observed within one hour and expected to continue in the next two hours. Flooding is threatening be alert and prepare for early evacuation, especially households near the river or with vulnerable members.": "Grabe nga pag-ulan sulod sa usa ka oras ug magpadayon sa sunod nga duha ka oras. Naghulga ang pagbaha mag-alerto ug pangandam alang sa sayo nga pagbakwit.",
+    "Action • BE ALERT!": "Aksyon • BE ALERT!",
     "Red warning": "Pula nga pasidaan",
-    "ALERT - RED": "ALERTO - PULA",
-    "Red Evacuation Level": "Lebel sa Pula nga Pagbakwit",
-    "Imminent river overflow. Evacuate immediately following designated community escape routes to high ground or assigned evacuation shelters.": "Hapit na moawas ang suba. Bakwit dayon subay sa gitudlong agianan sa komunidad paingon sa taas nga dapit o gitudlong sentro sa pagbakwit.",
-    "Trigger · 4.0m river level": "Sukdanan · 4.0 m nga lebel sa suba",
-    "Serious flooding is expected. Act now: follow official instructions and evacuate to a safe area.": "Gilauman ang grabeng pagbaha. Lihok dayon: sunda ang opisyal nga instruksyon ug pagbakwit ngadto sa luwas nga dapit.",
-    "Rainfall rate: more than 30 mm/hour": "Kusog sa pag-ulan: labaw sa 30 mm/oras",
+    "Red Rainfall Warning Signal": "Red Rainfall Warning Signal",
+    "Torrential, non-stop rainfall observed within one hour and expected to continue in the next two hours. Severe flooding is expected evacuate immediately to higher ground or designated evacuation centers.": "Walay hunong nga kusog kaayong pag-ulan sulod sa usa ka oras ug magpadayon sa sunod nga duha ka oras. Grabe nga pagbaha ang gilauman bakwit dayon!",
+    "Action • EVACUATE!": "Aksyon • EVACUATE!",
+    "Source:": "Tinubdan:",
     "Alert level 1": "Lebel sa alerto 1",
     "Alert level 2": "Lebel sa alerto 2",
     "Alert level 3": "Lebel sa alerto 3",
@@ -176,12 +168,13 @@
     "Dial 117": "Tawag sa 117",
     "Philippine Red Cross — Davao": "Philippine Red Cross — Davao",
     "Emergency medical assistance, blood services, and disaster relief operations.": "Tabang medikal sa emerhensya, serbisyo sa dugo, ug operasyon sa pagtabang human sa katalagman.",
-    "Other useful contacts:": "Uban pang mapuslanong kontak:",
-    "Barangay Matina Pangi Hall · 0951 361 7703": "Barangay Hall sa Matina Pangi · 0951 361 7703",
-    "NDRRMC · (02) 8911-1406": "NDRRMC · (02) 8911-1406",
-    "PAGASA · (02) 8284-0800": "PAGASA · (02) 8284-0800",
-    "Philippine Red Cross national hotline · 143": "Nasudnong hotline sa Philippine Red Cross · 143",
-    "Confirm local hotline availability with the relevant office before relying on it.": "Kumpirmaha sa may kalabotang opisina kon aktibo ang lokal nga hotline sa dili pa mosalig niini.",
+    "Head BDRRM Officer • Barangay Matina Pangi": "Head BDRRM Officer • Barangay Matina Pangi",
+    "Other useful contacts:": "Ubang mapuslanong mga kontak:",
+    "OTHER USEFUL CONTACTS": "UBANG MAPUSLANONG MGA KONTAK",
+    "Local Barangay Emergency Desk": "Lokal nga emergency desk sa barangay",
+    "National Disaster Risk Reduction & Management": "Nasudnong Pagpakunhod sa Risgo ug Pagdumala sa Kalamidad",
+    "Weather & Rainfall Advisory Hotline": "Hotline sa mga pahibalo bahin sa panahon ug ulan",
+    "National Emergency & Rescue Hotline": "Nasudnong hotline sa emerhensya ug pagluwas",
     "Primary emergency response": "Pangunang tubag sa emerhensya",
     "911 · 24/7 emergency response": "911 · serbisyo sa emerhensya 24/7",
     "Barangay Matina Pangi Hall": "Barangay Hall sa Matina Pangi",
@@ -240,16 +233,16 @@
     "Evacuation map": "Mapa sa pagbakwit",
     "Know where to go before the water rises — mapped for Barangay Matina Pangi.": "Hibaloa asa moadto sa dili pa mosaka ang tubig — mapa alang sa Barangay Matina Pangi.",
     "Matina Pangi Elementary School": "Matina Pangi Elementary School",
-    "Purok 3-A Gymnasium Monteritz": "Purok 3-A Gymnasium Monteritz",
+    "Purok 10 Mt. Terrace Court": "Purok 10 Mt. Terrace Court",
     "Evacuation site": "Sentro sa pagbakwit",
     "Get directions": "Pangitaa ang direksyon",
     "Show Matina Pangi Elementary School on the map": "Ipakita ang Matina Pangi Elementary School sa mapa",
     "Show Barangay Matina Pangi Hall on the map": "Ipakita ang Barangay Matina Pangi Hall sa mapa",
-    "Show Purok 3-A Gymnasium Monteritz on the map": "Ipakita ang Purok 3-A Gymnasium Monteritz sa mapa",
+    "Show Purok 10 Mt. Terrace Court on the map": "Ipakita ang Purok 10 Mt. Terrace Court sa mapa",
     "Designated evacuation sites": "Mga gitudlong sentro sa pagbakwit",
     "Km. 9, Talomo, Davao City. Select to show this designated evacuation site on the map.": "Km. 9, Talomo, Davao City. Pilia aron ipakita kining gitudlong sentro sa pagbakwit sa mapa.",
     "Matina Pangi Road, Purok 8-A. Select to show this designated evacuation site on the map.": "Matina Pangi Road, Purok 8-A. Pilia aron ipakita kining gitudlong sentro sa pagbakwit sa mapa.",
-    "Purok 3-A, Monteritz, Matina Pangi, Davao City. Select to show this designated evacuation site on the map.": "Purok 3-A, Monteritz, Matina Pangi, Davao City. Pilia aron makita kining gitakdang evacuation site sa mapa.",
+    "Purok 10, Mt. Terrace, Matina Pangi, Davao City. Select to show this designated evacuation site on the map.": "Purok 10, Mt. Terrace, Matina Pangi, Davao City. Pilia aron makita kining gitakdang evacuation site sa mapa.",
     "Confirm which center is open and the safest route with Barangay Matina Pangi before travelling. Follow barangay and responder instructions during an emergency.": "Kumpirmaha sa Barangay Matina Pangi kon hain nga sentro ang abli ug unsay labing luwas nga agianan sa dili pa mobiyahe. Sunda ang instruksyon sa barangay ug mga tigresponde panahon sa emerhensya.",
     "Map shows the three designated evacuation sites. Site positions are approximate; confirm availability with the barangay.": "Gipakita sa mapa ang tulo ka gitudlong sentro sa pagbakwit. Banabana ang ilang lokasyon; kumpirmaha ang pagkaanaa niini sa barangay.",
     "Find places on the map": "Pangitaa ang mga lugar sa mapa",
@@ -259,7 +252,7 @@
     "Search evacuation centers": "Pangitaa ang mga sentro sa pagbakwit",
     "Map centered on the approximate Matina Pangi area. Your location is only used if you choose to share it.": "Nakasentro ang mapa sa banabana nga lugar sa Matina Pangi. Gamiton lamang ang imong lokasyon kon mopili ka sa pagpaambit niini.",
     "Interactive map centered on Matina Pangi, Davao City": "Interactive nga mapa nga nakasentro sa Matina Pangi, Davao City",
-    "Interactive map with the official Matina Pangi Elementary School, Barangay Matina Pangi Hall, and Purok 3-A Gymnasium Monteritz evacuation sites": "Mapa nga mapanglihok nga nagpakita sa opisyal nga mga sentro sa pagbakwit: Matina Pangi Elementary School, Barangay Matina Pangi Hall, ug Purok 3-A Gymnasium Monteritz",
+    "Interactive map with the official Matina Pangi Elementary School, Barangay Matina Pangi Hall, and Purok 10 Mt. Terrace Court evacuation sites": "Mapa nga mapanglihok nga nagpakita sa opisyal nga mga sentro sa pagbakwit: Matina Pangi Elementary School, Barangay Matina Pangi Hall, ug Purok 10 Mt. Terrace Court",
     "A JavaScript library for interactive maps": "Usa ka JavaScript library alang sa mga mapa nga mapanglihok",
     "1 of 4": "1 sa 4",
     "2 of 4": "2 sa 4",
@@ -562,12 +555,23 @@
           name: "Barangay Matina Pangi Hall"
         },
         gymnasium: {
-          coordinates: [7.1087, 125.5771],
-          name: "Purok 3-A Gymnasium Monteritz"
+          coordinates: [7.0842086, 125.5583172],
+          name: "Purok 10 Mt. Terrace Court"
         }
       };
       var siteCards = Array.prototype.slice.call(document.querySelectorAll(".evacuation-site-card"));
+      var gymCard = siteCards.filter(function (card) { return card.dataset.siteId === "gymnasium"; })[0];
+      var gymSite = gymCard && gymCard.closest(".evacuation-site");
+      var gymDirectionsLink = gymSite && gymSite.querySelector(".evacuation-directions");
       var siteMarkers = {};
+      function setGymDirectionsOrigin(origin) {
+        if (!gymDirectionsLink) return;
+        var destination = evacuationSites.gymnasium.coordinates.join(",");
+        gymDirectionsLink.href = "https://www.google.com/maps/dir/?api=1&destination=" +
+          encodeURIComponent(destination) +
+          (origin ? "&origin=" + encodeURIComponent(origin.join(",")) : "");
+      }
+
       Object.keys(evacuationSites).forEach(function (siteId) {
         var site = evacuationSites[siteId];
         var marker = L.marker(site.coordinates, {
@@ -628,6 +632,7 @@
         locationStatus.textContent = translate("Requesting your location permission…");
         navigator.geolocation.getCurrentPosition(function (position) {
           var userLocation = [position.coords.latitude, position.coords.longitude];
+          setGymDirectionsOrigin(userLocation);
           evacuationMap.setView(userLocation, 16);
           L.circleMarker(userLocation, {
             radius: 9,
@@ -641,6 +646,7 @@
           locationStatus.textContent = translate("Your location is shown on this map. Select “Search evacuation centers” to search near you. The browser shares location only after your permission.");
           locateMeButton.disabled = false;
         }, function (error) {
+          setGymDirectionsOrigin(null);
           nearbyCentersLink.href = areaSearchUrl;
           var messages = {
             1: translate("Location permission was denied. Allow location access in your browser or search around Matina Pangi instead."),
