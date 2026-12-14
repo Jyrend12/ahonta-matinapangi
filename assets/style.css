@@ -3806,7 +3806,7 @@ main .section-sub,
 }
 
 .film-copy {
-  margin-top: clamp(1.5rem, 3vw, 2rem);
+  margin: clamp(1.5rem, 3vw, 2rem) 0 0;
   text-align: left;
 }
 
@@ -3846,7 +3846,7 @@ main .section-sub,
 }
 
 .film-copy p:not(.film-eyebrow) {
-  max-width: 76ch;
+  max-width: none;
   margin: 0 0 .75rem;
   color: #a4b2c5;
   font-size: .98rem;
